@@ -1,0 +1,25 @@
+{
+    "name": "lite/validator",
+    "description": "Module validator",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "maks123m",
+            "email": "maksmamix0@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^7.4 | ^8.0"
+    },
+    "autoload": {
+       "psr-4": {
+           "Validator\\": "src/"
+       },
+        "files": [
+            "src/helpers.php"
+        ]
+
+   }
+}
